@@ -111,5 +111,5 @@ I would love to hear your thoughts, comments and criticisms of this. You can rea
 Gordon Casey  
 [gordon@brave.ly](mailto:gordon@brave.ly)  
 [@gordonwcasey](https://twitter.com/gordonwcasey)   
-[https://github.com/gordonwcasey/brave](https://github.com/gordonwcasey/brave)   
+[https://github.com/gordonwcasey/brave/wiki](https://github.com/gordonwcasey/brave/wiki)   
 [www.brave.ly](www.brave.ly)
