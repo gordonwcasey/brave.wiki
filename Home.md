@@ -106,10 +106,10 @@ Secondarily, it will serve as an example, a demonstration that other more tradit
 
 ## Get in Touch
 
-I would love to hear your thoughts, comments and criticisms of this. You can reach me at any of the places below and you can find a copy of this document for copy up on GitHub shortly. 
+I would love to hear your thoughts, comments and criticisms of this. You can reach me at any of the places below and suggest edits on GitHub. 
 
-Gordon Casey
-[gordon@brave.ly](mailto:gordon@brave.ly)
-@gordonwcasey 
-[https://github.com/gordonwcasey/brave](https://github.com/gordonwcasey/brave) 
+Gordon Casey  
+[gordon@brave.ly](mailto:gordon@brave.ly)  
+[@gordonwcasey](https://twitter.com/gordonwcasey)   
+[https://github.com/gordonwcasey/brave](https://github.com/gordonwcasey/brave)   
 [www.brave.ly](www.brave.ly)
