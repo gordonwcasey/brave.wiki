@@ -16,7 +16,7 @@ In other words – Facebook continues to make money because you’re using it, b
 
 At brave.ly we are building a community of people around the principle of being kind, of doing good – the platform will allow you to offer, or ask for, help or assistance. 
 
-The app we are building on this platform is centered around emergency, or urgent situations –your friends, family and neighbours can alert you, and other users, if they urgently need assistance, or see a situation where immediate help is required. 
+The app we are building on this platform is centered around urgency – your friends, family and neighbours can alert you, and other users, if they urgently need assistance, or see a situation where immediate help is required. 
 
 But we also hope that people will use it to ask for smaller things – borrowing the proverbial cup of sugar, getting a ride, helping to find a resource. 
 
@@ -38,17 +38,17 @@ The more the platform is used, the more valuable it is – so why not directly a
 
 We’ve seen over the past twenty years or so that a remarkable thing happens when you give away ownership and/or control. Creativity and distribution are so closely aligned that the only way to maximize the value of any idea appears to be to let it loose and abandon the idea of getting or retaining credit for it. 
 
-At the same time there are valid criticisms and concerns around the model of ownership prevalent at companies with a business model that is predicated on thick networks. Their revenue is driven by the size of their crowd, and the crowd gets immense value from the product being created but no direct monetary value or control as a result of participation in the network. 
+At the same time there are valid criticisms and concerns around the model of ownership prevalent at companies with a business model that is predicated on thick networks - i.e. a network with sufficient volume as to enable 'network effects' to take place. Their revenue is driven by the size of their crowd, and the crowd gets immense value from the product being created but no direct monetary value or control as a result of participation in the network. 
 
 The rise of the blockchain is set to allow nearly frictionless transfer of digital assets, and at a marginal cost so close to zero that micro-transactions of currency or shares, as just two examples, will be feasible for anyone with access to the internet. 
 
 Therefore, a business that derives its revenue as a direct result of the size of its network is now capable of giving it away at scale and it is both more fair to the users to do so, and it makes more business sense too. 
 
-Users are inclined to join because they will participate in the ownership and profit of the organization, they will engage regularly because that will maximize their level of participation, they will encourage others to join and participate because that will increase the potential size of the revenue and profit. And businesses, of course, will only pay for the enterprise solutions if the network is sufficiently large to drive the insights and access that they are willing to pay for. And the larger the size of the network, the greater the likelihood they will pay, and the greater range of use cases that will be of commercial interest.
+Users are inclined to join because they will participate in the ownership and profit of the organization, they will engage regularly because that will maximize their level of participation, they will encourage others to join and participate because that will increase the potential size of the revenue and profit. And businesses, of course, will only pay for the enterprise solutions (see more below) if the network is sufficiently large to drive the insights and access that they are willing to pay for. And the larger the size of the network, the greater the likelihood they will pay, and the greater range of use cases that will be of commercial interest.
 
 ## Why Acts of Kindness & Personal Safety?
 
-It drives me nuts that we have all of this amazing technology in our pockets but when it comes to needing help, either in an emergency or in general, we’re pretty much stuck in the 80’s. 
+It drives me nuts that we have all of this amazing technology in our pockets but when it comes to needing help, either in an emergency or in general, we’re pretty much stuck in the 80’s. There are many reasons for this but it is not for lack of trying - there are dozens of attempts underway to try to bring us up to date here but with, generally speaking, only faltering success to date.
 
 I believe fundamentally that people want to do good. Most of the opportunities to do so are either so daunting as to be unfeasible, or so small as to feel meaningless. I realized when I was a kid that if everybody in the world just looked out for the few people in their immediate surroundings, that the whole world would be fine. And now we can build a tool to empower each person to choose to do that. 
 
