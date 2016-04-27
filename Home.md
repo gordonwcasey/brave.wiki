@@ -1,5 +1,5 @@
 # THE BRAVE MANIFESTO
-Compassion, Kindness and Emergency
+Compassion, Kindness and Urgency
 
 ## A Platform of, by and for…
 
@@ -12,7 +12,7 @@ And imagine those shares could either be redeemed immediately back to Facebook f
 
 In other words – Facebook continues to make money because you’re using it, but you get to participate in the value that you are directly contributing to them. Maybe the shares come with some voting rights so you might even have a say in how the company is run, how much executives are paid...
 
-## Okay… But What is Brave.ly?
+## Okay… But What is Brave?
 
 > Brave - a mobile app for urgent acts of kindness
 
@@ -30,7 +30,7 @@ Isn't that the kind of world you want to live in, to help create? Isn't this an 
 
 And what does this have to do the initial question about Facebook shares?
 
-Apps are fun, but generally trivial. However, they are powerful because of that - a simple app has the power to change the world just by shifting our daily behaviour ever so slightly. 
+Apps are fun, but generally considered trivial. However, they are powerful because of that - a simple app has the power to change the world just by shifting our behaviour ever so slightly. 
 
 Beneath the app we will also build a platform so that others can build their own apps, hardware devices or anything they can imagine - all of which will have access to the network and be able to summon help from each other.  
 
@@ -42,21 +42,25 @@ Every time you use it, you will get a share (or a micro-share – the algorithm 
 
 ## Why Give It Away?
 
-Because the business makes money by virtue of the number of users that participate on the platform. 
+Because the value of the platform is determined by the number of users that participate on it. 
 
-The more the platform is used, the more valuable it is – so why not directly and perfectly align the interests of the business with the interests of our users. It’s classic collaboration-driven win-win.
+The more it is used, the more valuable it is and the more options we will have to ensure the community is sustainable – so why not directly align those interests with the interests of the users. 
 
-We’ve seen over the past twenty years or so that a remarkable thing happens when you give away ownership and/or control. Creativity and distribution are so closely aligned that the only way to maximize the value of any idea appears to be to let it loose and abandon the idea of getting or retaining credit for it. 
+We’ve seen time and again that giving away ownership and control, and inviting collaboration and contribution lead to creativity that is orders of magnitude greater than what is possible within closely held and controlled organisations. 
 
-At the same time there are valid criticisms and concerns around the model of ownership prevalent at companies with a business model that is predicated on thick networks - i.e. a network with sufficient volume as to enable 'network effects' to take place. Their revenue is driven by the size of their crowd, and the crowd gets immense value from the product being created but no direct monetary value or control as a result of participation in the network. 
+The only way we can maximise the value and impact of the Brave vision is to give it to you, in every sense, and see what happens. 
 
-The rise of the blockchain is set to allow nearly frictionless transfer of digital assets, and at a marginal cost so close to zero that micro-transactions of currency or shares, as just two examples, will be feasible for anyone with access to the internet. 
+In addition there are valid criticisms and concerns around the model of ownership prevalent at companies with a business model that is predicated on thick networks - i.e. networks with enough volume for 'network effects' to take place. Their revenue is driven by the size of their crowd, and the crowd gets immense value from the product being created but no direct monetary value or control as a result of participation in the network. 
 
-> Therefore, a business that derives its revenue as a direct result of the size of its network is now capable of giving it away at scale and it is both more fair to the users to do so, and it makes more business sense too. 
+And while this is happening, the rise of the blockchain is set to allow nearly frictionless transfer of digital assets, and at a marginal cost so close to zero that micro-transactions of currency or shares, as just two examples, will be feasible for anyone with access to the internet. 
 
-Users are inclined to join because they will participate in the ownership and profit of the organization, they will engage regularly because that will maximize their level of participation, they will encourage others to join and participate because that will increase the potential size of the revenue and profit. And businesses, of course, will only pay for the enterprise solutions (see more below) if the network is sufficiently large to drive the insights and access that they are willing to pay for. And the larger the size of the network, the greater the likelihood they will pay, and the greater range of use cases that will be of commercial interest.
+> Therefore, a community that can drive revenue due to the size of its network is now able to give it away at scale; and it is more fair to the users to do so, and it makes business sense too. 
 
-## Why Acts of Kindness & Personal Safety?
+Users are inclined to join because they will participate in the ownership and profit of the organization, they will engage regularly because that will maximize their level of participation, they will encourage others to join and participate because that will improve the functioning of the network, and increase the potential size of the revenue and profit. 
+
+Businesses, of course, will only pay for the enterprise solutions (see more below) if the network is sufficiently large to drive the insights and access that they are willing to pay for. And the larger the size of the network, the greater the likelihood they will pay, and the greater range of use cases that will be of commercial interest.
+
+## Why Acts of Kindness 
 
 It drives me nuts that we have all of this amazing technology in our pockets but when it comes to needing help, either in an emergency or in general, we’re pretty much stuck in the 80’s. There are many reasons for this but it is not for lack of trying - there are dozens of attempts underway to try to bring us up to date here but,  generally speaking, with only faltering success so far.
 
@@ -64,21 +68,27 @@ I believe fundamentally that people want to do good. Most of the opportunities t
 
 At the same time there are about 7 million people who die of heart attacks outside hospitals every year. Experts estimate that about 40% of those might be survivable if the victims received critical care within the first 4 minutes. No matter how fast your ambulance is, there’s not much chance that it’s going to get there in 4 minutes, so your best bet is still finding a human to give you CPR. (Drones with defribulators are cool, but a human is still required there too and it won’t help if the drone can’t find you.)
 
-We are still, for the most part, using telephones to request emergency assistance while we use our phones to instantly send our GPS and stored data to our taxis, telling them who we are and whether or not we’re a good tipper. There are lots of people working on the next generation of EMS but we can move everything forward by a decade overnight with a simple app if we choose to. 
+We are still, for the most part, using telephones to request emergency assistance while we use our phones to instantly send our GPS and stored data to our taxis, telling them who we are and whether or not we’re a good tipper. There are lots of people working on the next generation of emergency response but we can move everything forward by a decade overnight with a simple app if we choose to. 
 
 It struck me that my love of random acts of kindness and my passion to launch a personal emergency app were two sides of the same coin. Both require people to be willing to help a stranger, and to be willing to call on a stranger when in need. 
 
 The dream is that use of these features would not only save lives but bring communities and neighbourhoods closer; it could make people - strangers - feel a greater sense of connection and empathy and increase our sense of responsibility to those around us. 
 
-## Crowd-funding, Crowd-investing, Crowd-sourcing (and Crowd-governance)
+## Crowd-funding, Crowd-investing, Crowd-sourcing, Crowd-governance and Transparency
 
-We intend to launch a crowdfunding campaign to fund both the technological development and the legal legwork necessary to move this forward. The simple functionality of the app itself has already been developed but the platform that we want to build so that others can replicate this locally and with other, unique use cases (see below) has yet to be built and there are both technological and legal hurdles before the shares can be issued, redeemed and sold in the way that we envisage would provide the most value to users.
+We intend to launch a crowdfunding campaign to fund both the technological development and the legal legwork necessary to move this forward. 
 
-We also intend to launch a crowd-investing campaign (on weifund.io and possibly others) once we have ensured that it’s legal to do so. 
+The simple functionality of the app itself is already being developed but we will need help from the crowd both to test it and determine what features to roll out next, and to build the platform  so that others can replicate this locally and with other, unique use cases (more below). 
 
-And we also want to crowdsource your knowledge, so as soon as you sign up for this program (and we’ve released version 1.0), we’ll send you an access code to download the app (iOS only for now – sorry) and tell us what you would like to use it for, what features you think would be most useful for you and what use cases you could see for this platform to really help the most needy people in the most meaningful way.
+And there are both technological and legal hurdles before the shares can be issued, redeemed and sold in the way that we envisage would provide the most value to users. 
 
-Crowd-governance is something that we aspire to. We would eventually hope to allow our users to control the direction and governance of the organization. However, we do not think that this is appropriate at this nascent stage. We will, however, keep all of our documentation public at all times, and in real time. And we expect to be running experiments with crowd-governance within the first 6 months of going live. 
+We also intend to launch a crowd-investing campaign, although it should be noted that we will probably be issuing tokens that will be exchangeable for shares in the future, rather than shares itself. (Both for the campaign and possibly for the app and platform as well - we're looking to you for guidance, technical and otherwise, on issues such as this.)
+
+In fact, your knowledge, thoughts, experience and feedback is critical - so as soon as you sign up to join this community (and we’ve released version 1.0), we’ll send you an access code to download the app (iOS to start) and tell us what you would like to use it for, what features you think would be most useful for you and what use cases you could see for this platform to really help the most needy people in the most meaningful way.
+
+Crowd-governance and self-organisation is the only way to build this community but we are still unclear on what the best framework is to achieve this. To start we'll likely just have a Facebook group and hopefully we can use that, at least, to determine what to use as things scale up. 
+
+Radical Transparency is the goal - all code, internal documents, emails, financials, everything will be publicly available for scrutiny and discussion.  
 
 ## Platform – Did Somebody Say Platform?
 
@@ -86,41 +96,41 @@ The intention is to build the Brave app and then build an underlying platform so
 
 For example, if you built a hardware button that was distributed across a specific brand of wheelchair and primary contacts of the people using those chairs would receive notification any time the button was pressed on a separately branded app. Those primary contacts, and the people in the wheelchair that had the app installed on their own devices, would receive an Emergency Alert generated by the Brave app.  
 
-## Any Other Platforms We Should Know About
+## Shares, or Tokens, for different Contributors
 
-In addition, the whole system of issuing the shares in such a way as to achieve our goals here, will also be subsequently presented as a platform such that anybody who wishes to do the same thing with a different product (whether or not it will be plugged into the Brave app platform) will be able to do so in a similar plug and play manner – no legal expertise required. (This might be developed by someone else entirely and we will gladly use it if so.) 
+An important consideration to all of this is that there are other ways to earn shares but it will all be maintained under the same rubric. 
 
-## Share for Share, not Necessarily a-like
+As someone working on this full-time every day, I will get a certain number of shares for my work on the project. As more of you come into the community and contribute time and effort as developers, designers, ambassadors, marketers, content producers and even direct employees they will also get shares for their work (in addition to salaries where appropriate – all of which will be made public.) 
 
-An important caveat to all of this is that there are other ways to earn shares but it will all be maintained under the same rubric. As initial founder I will get a certain number of shares for every day that I work on the project. As more people come on board as co-founders and employees they will also get shares for their work (in addition to salaries where appropriate – all of which will be made public.) And investors who give large amounts of cash up front may also receive shares - but we are hoping that we will not need to seek traditional VC or Angel funding but will be able to do everything through crowd-investing. 
+Investors who give large amounts of cash up front may also receive shares - but all through the same process and system by which everyone gets their shares.  
 
-> In any event, at all times users will control no less than 51% of the organisation and the goal is to increase that to as close to 100% as possible. 
+> Users will own, control and determine the direction of the organisation.  
 
-## Money – Did You Explain How You Will Make Money
+## Money – Please Explain How You Will Make Money
 
-No, I didn’t, let me do that briefly. 
+Okay, let me do that briefly. 
 
-Note though that there is a bit of an assumption here that with a sufficiently large network we will have a few choices of how to monetize. Without a sufficiently large network, this won’t work at all - so if we succeed at one we expect to succeed at the other.
+Note though that there is a bit of an assumption here that with a sufficiently large network we will have a few choices of how to monetize. Without a sufficiently large network, this won’t work at all...
 
-That said, the initial businesses that we will be approaching are security companies (that want to be alerted by their customers when there is an issue), personal health assistants (home-care nurses and other caregivers), residential and commercial communities (that want to be able to monitor alerts over time and place as well as have the ability to communicate in a discrete fashion to their residents). 
+The initial businesses that we will be approaching are security companies (that want to be alerted by their customers when there is an issue), personal health assistants (home-care nurses and other caregivers), residential and commercial communities (that want to be able to monitor alerts over time and place as well as have the ability to communicate in a discrete fashion to their residents). 
 
 There are a number of very successful businesses that operate in the alert sector already. Their fees are relatively high (in the region of $100 per user per month) and I understand that a lot of that is driven by fixed costs. 
 
-Our service would enable everyone to access a lot of that functionality for free. Both existing and new service providers could scale up with enterprise features (web platforms, dashboards, metadata reporting) and once the platform is built, they could build white label versions or their own unique apps or devices that tap into the platform infrastructure.  
+Our service would enable everyone to access a lot of that functionality for free. Both existing and new service providers could scale up with enterprise features (web platforms, dashboards, metadata reporting) and once the platform is built, they could build white label versions or their own unique apps, functionality or even devices that tap into the platform infrastructure.  
 
 ## Personally Speaking
 
-There’s no Silicon Valley unicorn goal here; I'm not trying to build a multi-billion-dollar company that will make a few people incredibly wealthy. I’m actually trying to put the basic pieces in place for the world’s first multi-trillion dollar enterprise to emerge - all of it to be distributed to users. 
+There’s no Silicon Valley unicorn goal here; I'm not trying to build a multi-billion-dollar company that will make a few people incredibly wealthy. I’m actually trying to put the basic pieces in place for the world’s first multi-trillion dollar community to emerge - all of it to be owned by, controlled by and distributed to its users. 
 
-> An enterprise that will make every person who uses it a little bit wealthier, more independent, and more susceptible to perform acts of kindness. 
+> Can we increase the kindness in the world while making all members of the community a little safer, more collaborative and even wealthier.  
 
-An organization that will make it easy to be kind – because of the intrinsic features of the platform, because of the number of ways that others can build on top of it, and because you actually get paid to use it instead of the other way around.
+We want to build an organization that will make it easy to be kind – because of the intrinsic features of the platform, because of the number of ways that others can build on top of it, and because you actually get paid to use it instead of the other way around.
 
-Secondarily, it will serve as an example, a proof of concept that other more traditional platforms can copy so that their users are enriched rather than simply being the sources of the data that drives the revenue. 
+Lastly, it will serve as an example, a proof of concept that other more traditional platforms can copy so that their users are enriched rather than simply being the sources of the data that drives the revenue. 
 
 ## Get in Touch
 
-I would love to hear your thoughts, comments and criticisms of this. You can reach me at any of the places below and suggest edits on GitHub. 
+We would love to hear your thoughts, comments and criticisms of this. You can reach me at any of the places below and suggest edits to this document on GitHub. 
 
 Gordon Casey  
 [gordon@brave.ly](mailto:gordon@brave.ly)  
