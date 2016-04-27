@@ -6,29 +6,39 @@ Compassion, Kindness and Emergency
 > “Give it away give it away give it away now…” 
 > – Red Hot Chili Peppers
 
-Imagine if every time you used Facebook you got rewarded with Facebook equity (shares). Post a news item, get one share, send a message, get a share, have a post go viral? Lots of shares. 
+Imagine if every time you used Facebook you automatically got rewarded with shares, equity, in Facebook itself. Post a news item, get one share, send a message, get a share, have a post go viral? Lots of shares. 
 
-And imagine those shares could either be redeemed immediately back to Facebook for the current price, or they could be sold on an independent, intermediary-free market for whatever the secondary market was willing to pay?
+And imagine those shares could either be redeemed immediately back to Facebook for the current price, or they could be sold. (On an independent, intermediary-free market for whatever the secondary market was willing to pay?)
 
-In other words – Facebook continues to make money because you’re using it, but you get to participate in the value that you are directly contributing to them. 
+In other words – Facebook continues to make money because you’re using it, but you get to participate in the value that you are directly contributing to them. Maybe the shares come with some voting rights so you might even have a say in how the company is run, how much executives are paid...
 
 ## Okay… But What is Brave.ly?
 
+> Brave - a mobile app for urgent acts of kindness
+
 At brave.ly we are building a community of people around the principle of being kind, of doing good – the platform will allow you to offer, or ask for, help or assistance. 
 
-The app we are building on this platform is centered around urgency – your friends, family and neighbours can alert you, and other users, if they urgently need assistance, or see a situation where immediate help is required. 
+We're starting with an app. It is centered around urgency and location – anybody who is nearby, your friends, family and neighbours can alert you, and other users nearby, if they urgently need assistance, or see a situation where immediate help is required. 
 
-But we also hope that people will use it to ask for smaller things – borrowing the proverbial cup of sugar, getting a ride, helping to find a resource. 
+From the smallest act of kindness - the proverbial cup of sugar, getting a ride, borrowing a charger cable - to the largest - giving CPR, staunching a wound, preventing a physical attack. 
 
-> In other words, we are building a platform for acts of kindness, centered around a core act of kindness – helping strangers in an emergency. 
+> In other words, we are building a platform for all acts of kindness, centered around the core act of helping nearby strangers that need immediate help.
 
-And if you’re in a helping kind of mood, you can launch the platform and search for ways that you can help nearby. 
+Isn't that the kind of world you want to live in, to help create? Isn't this an idea you'd like to share? 
 
 ## Back to the Fictional Facebook Scenario
 
 And what does this have to do the initial question about Facebook shares?
 
-Our platform is going to be owned by the people who use it. Every time you use it, you will get a share (or a micro-share – the algorithm will take some tweaking). Every time you upvote the actions of someone else on the platform you will get a share (and so will they). This will all happen in real-time and you can hold on to your shares for capital appreciation or for income (dividends will be declared regularly) or you can sell them; either back to the company (redeeming the shares) or to a third party. 
+Apps are fun, but generally trivial. However, they are powerful because of that - a simple app has the power to change the world just by shifting our daily behaviour ever so slightly. 
+
+Beneath the app we will also build a platform so that others can build their own apps, hardware devices or anything they can imagine - all of which will have access to the network and be able to summon help from each other.  
+
+> And who will own the app, who will own the platform? You will.
+
+Our platform is going to be owned by the people who use it, the people who build it, the people who help it to grow. 
+
+Every time you use it, you will get a share (or a micro-share – the algorithm will take some tweaking). Every time you upvote the actions of someone else on the platform you will get a share (and so will they). This will all happen in real-time and you can hold on to your shares for capital appreciation or for income (dividends) or you can sell them; either back to the company (redeeming the shares) or to a third party. 
 
 ## Why Give It Away?
 
