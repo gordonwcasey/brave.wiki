@@ -3,7 +3,7 @@ Kindness, Compassion and Urgency
 
 ## What is Brave?
 
-### > Brave - a mobile app for urgent acts of kindness
+### A mobile app for urgent acts of kindness
 
 At brave.ly we are building a community of people around the principle of being kind, of doing good, of helping the person next to you – the platform will allow you to offer, or ask for, help or assistance. 
 
@@ -11,7 +11,7 @@ We're starting with a mobile app. It is centered around urgency and location –
 
 From the smallest act of kindness - the proverbial cup of sugar, getting a ride, borrowing a bike pump - to the largest - giving CPR, putting out a fire, preventing a physical attack. 
 
-> In other words, we are building a platform for all acts of kindness, centered around the core principle of urgency: people nearby that need help now. 
+> **In other words, we are building a platform for all acts of kindness, centered around the core principle of urgency: people nearby that need help now.** 
 
 Isn't that the kind of world you want to live in, to help create? Isn't this an idea you'd like to share? 
 
@@ -32,7 +32,7 @@ Apps are fun, but generally considered trivial. However, therein lies their powe
 
 Beneath the Brave app we will also build a platform so that others can build their own apps, hardware devices or anything they can imagine - all of which will have access to the network and be able to summon help from each other.  
 
-> And who will own the app, who will own the platform? You will.
+> And who will own the app, who will own the platform? **You will.**
 
 Our platform is going to be owned by the people who use it, the people who build it, the people who help it to grow. 
 
@@ -52,7 +52,7 @@ In addition, there are valid criticisms and concerns around the model of ownersh
 
 Mass distribution of ownership hasn't been all that easy until very recently. Blockchain technology is set to allow nearly frictionless transfer of digital assets, the creation of secure self-sovereign identities, and decentralised distribution of control, and all at a marginal cost so close to zero that micro-transactions of currency or shares, as just two examples, will be feasible for anyone with access to the internet. 
 
-> Therefore, a community that can drive revenue due to the size of its network is now able to give it away at scale; and that revenue can go directly to the users. (OMG!) 
+> Therefore, a community that can drive revenue due to the size of its network is now able to give it away at scale; and **that revenue can go directly to the users.** (OMG!) 
 
 Users are inclined to join because they will participate in the control, ownership and profit of the organisation, they will engage regularly because that will maximize their level of participation and ensure the organisation remains true to their own values, they will encourage others to join and participate because that will improve the functioning of the network, and increase the potential size of the revenue and profit. And they will only allow revenue models that they are comfortable with.
 
@@ -102,7 +102,7 @@ As someone working on this full-time every day, I will get a certain number of s
 
 Investors who give large amounts of cash up front may also receive shares - but all through the same process and system by which everyone gets their shares.  
 
-> Users will own, control and determine the direction of the organisation.  
+**> Users will own, control and determine the direction of the organisation.  **
 
 ## Money – Please Explain How You Will Make Money
 
@@ -124,7 +124,7 @@ There’s no Silicon Valley unicorn goal here; I'm not trying to build a multi-b
 
 In reality this could be the foundation for the world’s first multi-trillion dollar community to emerge - all of it to be owned by, controlled by and distributed to its users. 
 
-> Can we increase the kindness in the world while making all members of the community a little safer, more collaborative and even wealthier?  
+**> Can we increase the kindness in the world while making all members of the community a little safer, more collaborative and even wealthier?**  
 
 We want to build an organization that will make it easy to be kind – because of the intrinsic features of the platform, because of the number of ways that others can build on top of it, and because you actually get paid to use it instead of the other way around.
 
